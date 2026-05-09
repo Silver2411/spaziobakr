@@ -169,7 +169,7 @@ export const dictionaries: Record<Locale, Dict> = {
       note: "Lo spazio è la sua materia.",
     },
     faq: {
-      eyebrow: "S.05 — Domande",
+      eyebrow: "S.04 — Domande",
       title: "Risposte rapide.",
       items: [
         {
@@ -368,7 +368,7 @@ export const dictionaries: Record<Locale, Dict> = {
       note: "The space is its matter.",
     },
     faq: {
-      eyebrow: "S.05 — Questions",
+      eyebrow: "S.04 — Questions",
       title: "Quick answers.",
       items: [
         {

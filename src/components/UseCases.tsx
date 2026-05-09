@@ -47,7 +47,7 @@ export function UseCases() {
                   {item.num}
                 </span>
                 <h3
-                  className="display col-span-7 transition-transform duration-700 ease-out md:col-span-5 md:group-hover:-translate-x-2"
+                  className="display col-span-10 transition-transform duration-700 ease-out md:col-span-5 md:group-hover:-translate-x-2"
                   style={{ fontSize: "clamp(1.5rem, 3.5vw, 3rem)" }}
                 >
                   {item.label}
@@ -55,28 +55,18 @@ export function UseCases() {
                 <p className="col-span-12 text-sm text-ink/70 md:col-span-5 md:text-base">
                   {item.body}
                 </p>
-                <span className="col-span-3 hidden justify-end text-right md:col-span-1 md:flex">
+                <span className="col-span-12 hidden justify-end text-right md:col-span-1 md:flex">
                   <AnimatePresence mode="wait">
-                    {hover === i ? (
+                    {hover === i && (
                       <motion.span
                         key="arrow"
                         initial={{ opacity: 0, x: -8 }}
                         animate={{ opacity: 1, x: 0 }}
                         exit={{ opacity: 0, x: 8 }}
-                        className="display-italic text-clay"
-                        style={{ fontSize: "1.75rem" }}
+                        className="text-ink/60"
+                        style={{ fontSize: "1.5rem", lineHeight: 1 }}
                       >
                         →
-                      </motion.span>
-                    ) : (
-                      <motion.span
-                        key="dot"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        exit={{ opacity: 0 }}
-                        className="text-ink/30"
-                      >
-                        ✶
                       </motion.span>
                     )}
                   </AnimatePresence>

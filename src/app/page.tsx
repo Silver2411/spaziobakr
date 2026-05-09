@@ -5,6 +5,7 @@ import { Gallery } from "@/components/Gallery";
 import { UseCases } from "@/components/UseCases";
 import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
+import { StickyWatermark } from "@/components/StickyWatermark";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <UseCases />
       <FAQ />
       <Footer />
+      <StickyWatermark />
     </main>
   );
 }
