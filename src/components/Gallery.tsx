@@ -43,38 +43,52 @@ function ParallaxImage({
 }
 
 /**
- * Minimal gallery — 4 photos, 2 captions. Streamlined layout:
- *   Row 1: full-bleed wide hero shot
- *   Row 2: photo + single caption
- *   Row 3: photo + single caption
- *   Row 4: full-width detail
+ * Editorial book-style gallery: each "spread" is a full-bleed image
+ * followed by a centered caption block that breathes. No floating
+ * side-captions, no alternating asymmetry — just a clean rhythm of
+ * image / text / image / text. Reads top-to-bottom like a hardcover.
  */
 export function Gallery() {
   const { t } = useT();
   const captions = t.gallery.captions;
 
+  // Two paired "spreads" — each pairs one photo with one caption.
+  const spreads = [
+    {
+      photo: photos.gallery[0],
+      caption: captions[0],
+      num: "01",
+      aspect: "aspect-[4/3] md:aspect-[16/9]",
+    },
+    {
+      photo: photos.gallery[1],
+      caption: captions[1],
+      num: "02",
+      aspect: "aspect-[4/5] md:aspect-[3/2]",
+    },
+  ];
+
   return (
     <section
       id="space"
-      className="relative bg-bone py-[clamp(4rem,10vw,8rem)]"
+      className="relative bg-bone py-[clamp(5rem,10vw,9rem)]"
     >
-      <div className="container-wide mb-[clamp(3rem,8vw,6rem)] grid grid-cols-1 gap-6 md:grid-cols-12">
-        <div className="md:col-span-3">
-          <Reveal>
-            <div className="eyebrow text-ink/55">{t.gallery.eyebrow}</div>
-          </Reveal>
-        </div>
-        <div className="md:col-span-8">
+      {/* Section header */}
+      <header className="container-wide mb-[clamp(4rem,9vw,7rem)] grid grid-cols-1 gap-y-6 md:grid-cols-12 md:items-end">
+        <Reveal className="md:col-span-3">
+          <div className="eyebrow text-ink/55">{t.gallery.eyebrow}</div>
+        </Reveal>
+        <div className="md:col-span-9">
           <h2
-            className="display text-balance"
+            className="display text-balance leading-[0.95]"
             style={{ fontSize: "clamp(2rem, 4.4vw, 4rem)" }}
           >
             <SplitReveal text={t.gallery.title} />
           </h2>
         </div>
-      </div>
+      </header>
 
-      {/* Row 1 — full-bleed wide */}
+      {/* Hero opening shot — full bleed, sets scale */}
       <Reveal>
         <ParallaxImage
           src={photos.gallery[2].src}
@@ -85,43 +99,32 @@ export function Gallery() {
         />
       </Reveal>
 
-      {/* Row 2 — image left + caption right */}
-      <div className="container-wide mt-[clamp(3rem,7vw,5rem)] grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-12">
-        <Reveal className="md:col-span-7">
-          <ParallaxImage
-            src={photos.gallery[0].src}
-            alt={photos.gallery[0].alt}
-            sizes="(max-width: 768px) 100vw, 58vw"
-            className="aspect-[4/5]"
-          />
-        </Reveal>
-        <Reveal delay={0.1} className="md:col-span-4 md:col-start-9 md:self-end">
-          <Caption
-            num="01"
-            title={captions[0].title}
-            body={captions[0].body}
-          />
-        </Reveal>
-      </div>
+      {/* Spreads — image / caption / image / caption */}
+      {spreads.map((s, i) => (
+        <div key={s.num}>
+          {/* Caption between photos — centered, generous breathing room */}
+          <div className="container-wide my-[clamp(4rem,9vw,7rem)]">
+            <Reveal delay={0.05}>
+              <Caption num={s.num} title={s.caption.title} body={s.caption.body} />
+            </Reveal>
+          </div>
 
-      {/* Row 3 — caption left + image right */}
-      <div className="container-wide mt-[clamp(3rem,7vw,5rem)] grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-12">
-        <Reveal className="order-2 md:order-1 md:col-span-4 md:self-end">
-          <Caption
-            num="02"
-            title={captions[1].title}
-            body={captions[1].body}
-          />
-        </Reveal>
-        <Reveal delay={0.1} className="order-1 md:order-2 md:col-span-7 md:col-start-6">
-          <ParallaxImage
-            src={photos.gallery[1].src}
-            alt={photos.gallery[1].alt}
-            sizes="(max-width: 768px) 100vw, 58vw"
-            className="aspect-[3/4]"
-          />
-        </Reveal>
-      </div>
+          {/* Photo — width contained for editorial feel, NOT edge-to-edge */}
+          <Reveal delay={i === 0 ? 0 : 0.05}>
+            <div className="mx-auto px-[clamp(1.25rem,4vw,3.5rem)]">
+              <div className="mx-auto max-w-[78rem]">
+                <ParallaxImage
+                  src={s.photo.src}
+                  alt={s.photo.alt}
+                  sizes="(max-width: 768px) 100vw, 78rem"
+                  className={s.aspect}
+                  amount={10}
+                />
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      ))}
     </section>
   );
 }
@@ -136,15 +139,17 @@ function Caption({
   body: string;
 }) {
   return (
-    <div>
-      <div className="eyebrow mb-3 text-ink/40">{num}</div>
+    <figcaption className="mx-auto max-w-[42rem] text-center">
+      <div className="eyebrow mb-5 text-ink/45">— {num}</div>
       <h3
-        className="display mb-3"
-        style={{ fontSize: "clamp(1.4rem, 2.4vw, 2rem)" }}
+        className="display mb-5 leading-[0.95]"
+        style={{ fontSize: "clamp(1.875rem, 3.4vw, 3rem)" }}
       >
         {title}
       </h3>
-      <p className="max-w-[36ch] text-ink/65">{body}</p>
-    </div>
+      <p className="mx-auto max-w-[42ch] text-[0.95rem] leading-[1.6] text-ink/70">
+        {body}
+      </p>
+    </figcaption>
   );
 }
