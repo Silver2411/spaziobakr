@@ -1,5 +1,6 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
+import { PhotoWall } from "@/components/PhotoWall";
 import { Manifesto } from "@/components/Manifesto";
 import { Gallery } from "@/components/Gallery";
 import { UseCases } from "@/components/UseCases";
@@ -12,6 +13,7 @@ export default function Home() {
     <main>
       <Navigation />
       <Hero />
+      <PhotoWall />
       <Manifesto />
       <Gallery />
       <UseCases />
