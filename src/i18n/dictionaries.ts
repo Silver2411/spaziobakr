@@ -186,7 +186,6 @@ export const dictionaries: Record<Locale, Dict> = {
       ],
       socials: [
         { label: "Instagram", href: "https://instagram.com" },
-        { label: "Vimeo", href: "https://vimeo.com" },
       ],
       legal: "© 2026 Spazio BAKR. Tutti i diritti riservati.",
     },
@@ -374,7 +373,6 @@ export const dictionaries: Record<Locale, Dict> = {
       ],
       socials: [
         { label: "Instagram", href: "https://instagram.com" },
-        { label: "Vimeo", href: "https://vimeo.com" },
       ],
       legal: "© 2026 Spazio BAKR. All rights reserved.",
     },
