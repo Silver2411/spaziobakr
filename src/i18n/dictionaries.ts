@@ -213,7 +213,7 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     booking: {
       title: "Prenota lo spazio",
-      sub: "Raccontaci il progetto: ti rispondiamo entro 24 ore con disponibilità, preventivo e dettagli logistici.",
+      sub: "Scrivici via email o chiama uno dei nostri contatti. Rispondiamo entro 24 ore con disponibilità e preventivo.",
       back: "Torna alla home",
       form: {
         name: "Nome e cognome",
@@ -422,7 +422,7 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     booking: {
       title: "Book the space",
-      sub: "Tell us about the project — we reply within 24 hours with availability, a quote and logistics.",
+      sub: "Write us an email or call one of our contacts. We reply within 24 hours with availability and a quote.",
       back: "Back to home",
       form: {
         name: "Name & surname",

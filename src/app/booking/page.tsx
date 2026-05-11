@@ -3,12 +3,15 @@
 import Link from "next/link";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
-import { BookingForm } from "@/components/BookingForm";
 import { useT } from "@/i18n/context";
 import { Reveal, SplitReveal } from "@/components/Reveal";
 
 export default function BookingPage() {
   const { t } = useT();
+
+  // Email is the first contact line; the rest are named phone contacts.
+  const [email, ...phones] = t.footer.contact;
+
   return (
     <main className="bg-bone">
       <Navigation variant="page" />
@@ -38,9 +41,52 @@ export default function BookingPage() {
         </div>
       </section>
 
-      <section className="container-wide pb-[clamp(4rem,10vw,8rem)]">
-        <div className="md:ml-[8.333%] md:max-w-[83%]">
-          <BookingForm />
+      <section className="container-wide pb-[clamp(6rem,14vw,10rem)]">
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
+          {/* Email — primary contact, large editorial scale */}
+          <Reveal className="md:col-span-9 md:col-start-2">
+            <div className="border-t hairline pt-8 md:pt-10">
+              <div className="eyebrow mb-5 text-ink/45">— Write us</div>
+              <a
+                href={`mailto:${email}`}
+                className="display block break-all leading-[0.95] transition-opacity hover:opacity-70"
+                style={{ fontSize: "clamp(1.625rem, 4.2vw, 3.5rem)" }}
+              >
+                {email}
+              </a>
+            </div>
+          </Reveal>
+
+          {/* Named phone contacts */}
+          <Reveal delay={0.1} className="md:col-span-9 md:col-start-2">
+            <div className="border-t hairline pt-8 md:pt-10">
+              <div className="eyebrow mb-5 text-ink/45">— Call us</div>
+              <ul className="divide-y hairline">
+                {phones.map((line) => {
+                  // line shape: "Camilla · +39 345 663 8150"
+                  const [name, ...rest] = line.split("·");
+                  const phone = rest.join("·").trim();
+                  const tel = phone.replace(/\s+/g, "");
+                  return (
+                    <li
+                      key={line}
+                      className="flex flex-col gap-2 py-4 md:flex-row md:items-baseline md:justify-between md:gap-6 md:py-5"
+                    >
+                      <span className="display" style={{ fontSize: "clamp(1.125rem, 1.8vw, 1.5rem)" }}>
+                        {name.trim()}
+                      </span>
+                      <a
+                        href={`tel:${tel}`}
+                        className="text-ink/75 tabular-nums transition-opacity hover:opacity-70"
+                      >
+                        {phone}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </Reveal>
         </div>
       </section>
 
