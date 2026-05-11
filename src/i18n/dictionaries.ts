@@ -227,50 +227,38 @@ export const dictionaries: Record<Locale, Dict> = {
       },
     },
     info: {
-      title: "Info pratiche",
-      sub: "Tutto quello che serve sapere prima di prenotare.",
+      title: "Informazioni",
+      sub: "L'essenziale, prima di scriverci.",
       back: "Torna alla home",
       sections: [
         {
-          title: "Come arrivare",
+          title: "Dove siamo",
           body: [
-            "Lo spazio si trova in zona —, Milano. Accesso comodo da Tangenziale Est e da Mappa MM Linea —.",
-            "Carico/scarico con ingresso dedicato a livello strada, parcheggio interno per 4 veicoli.",
+            "Somewhere in Milan. Indirizzo, accessi e dettagli logistici vengono condivisi alla conferma del booking.",
           ],
         },
         {
           title: "Tariffe",
           body: [
-            "Mezza giornata · 4 ore — su richiesta",
-            "Giornata intera · 8 ore — su richiesta",
-            "Multi-day / produzioni — preventivo personalizzato",
-            "Eventi serali — listino dedicato.",
+            "Ogni progetto riceve un preventivo dedicato, calibrato su durata, tipo di utilizzo e dimensioni della produzione.",
           ],
         },
         {
           title: "Cosa è incluso",
           body: [
-            "Uso esclusivo dell'intero spazio · 240 m² su un piano.",
-            "Energia, internet 1 Gbps, climatizzazione, illuminazione di servizio.",
-            "Una persona di studio in supporto durante tutto il booking.",
-            "Wi-Fi guest, area trucco, lounge, cucina di servizio.",
+            "Uso esclusivo dello spazio, energia, connessione, climatizzazione e supporto di studio. Tutto il resto si concorda.",
           ],
         },
         {
-          title: "Attrezzatura su richiesta",
+          title: "Attrezzatura",
           body: [
-            "Ciclorama bianco · 6 × 4 m",
-            "Fondali in tela · nero, grigio, bianco",
-            "Set illuminazione — Aputure, Profoto",
-            "Treppiedi, slider, monitor regia.",
+            "Su richiesta organizziamo set, fondali, illuminazione e crew. Le specifiche si definiscono insieme, sul brief.",
           ],
         },
         {
-          title: "Regolamento",
+          title: "Spazio",
           body: [
-            "Vietato fumare all'interno. Niente fuoco libero senza autorizzazione.",
-            "Catering esterno consentito; lasciamo lo spazio come l'abbiamo trovato.",
-            "Animali ben accetti, su richiesta.",
+            "Trattiamo lo spazio con cura e ci aspettiamo lo stesso. Le linee guida sono semplici e vengono condivise prima di ogni booking.",
           ],
         },
       ],
@@ -414,50 +402,38 @@ export const dictionaries: Record<Locale, Dict> = {
       },
     },
     info: {
-      title: "Practical info",
-      sub: "Everything you need to know before booking.",
+      title: "Information",
+      sub: "The essentials, before reaching out.",
       back: "Back to home",
       sections: [
         {
-          title: "How to reach us",
+          title: "Where we are",
           body: [
-            "The space is located in — district, Milan. Easy access from the eastern ring road and metro line —.",
-            "Loading dock with dedicated street-level entrance, internal parking for 4 vehicles.",
+            "Somewhere in Milan. Address, access and logistics are shared upon booking confirmation.",
           ],
         },
         {
           title: "Rates",
           body: [
-            "Half day · 4 hours — on request",
-            "Full day · 8 hours — on request",
-            "Multi-day / productions — custom quote",
-            "Evening events — dedicated rate card.",
+            "Every project gets a dedicated quote, calibrated on duration, type of use and production size.",
           ],
         },
         {
           title: "What's included",
           body: [
-            "Exclusive use of the entire space · 240 m² on one floor.",
-            "Energy, internet 1 Gbps, climate, service lighting.",
-            "One studio assistant on duty for the whole booking.",
-            "Guest Wi-Fi, make-up area, lounge, service kitchen.",
+            "Exclusive use of the space, energy, connectivity, climate, and studio support. Everything else is agreed upon.",
           ],
         },
         {
-          title: "Equipment on request",
+          title: "Equipment",
           body: [
-            "White cyclorama · 6 × 4 m",
-            "Cloth backdrops · black, grey, white",
-            "Lighting kits — Aputure, Profoto",
-            "Tripods, sliders, control monitors.",
+            "Sets, backdrops, lighting and crew on request. Specs are defined together, on the brief.",
           ],
         },
         {
-          title: "House rules",
+          title: "Space",
           body: [
-            "No smoking inside. No open flame without prior consent.",
-            "External catering allowed; the space goes back as we found it.",
-            "Pets welcome, on request.",
+            "We treat the space with care and expect the same. The house guidelines are simple and shared before each booking.",
           ],
         },
       ],
