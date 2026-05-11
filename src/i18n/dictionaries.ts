@@ -168,14 +168,6 @@ export const dictionaries: Record<Locale, Dict> = {
           q: "Quali sono i tempi di risposta?",
           a: "Email e WhatsApp vengono gestiti entro 24 ore nei giorni lavorativi. Per richieste urgenti consigliamo il contatto diretto via WhatsApp.",
         },
-        {
-          q: "Cosa è incluso nella tariffa base?",
-          a: "Uso esclusivo dello spazio, energia, internet, climatizzazione, una persona di studio in supporto. Attrezzatura tecnica su richiesta — la concordiamo via email o WhatsApp.",
-        },
-        {
-          q: "Avete una policy di cancellazione?",
-          a: "Cancellazione gratuita fino a 7 giorni prima. Tra 7 e 2 giorni: 50%. Oltre: tariffa intera.",
-        },
       ],
     },
     cta: {
@@ -363,14 +355,6 @@ export const dictionaries: Record<Locale, Dict> = {
         {
           q: "How fast do you reply?",
           a: "Email and WhatsApp are handled within 24 hours on business days. For urgent requests we recommend reaching out on WhatsApp.",
-        },
-        {
-          q: "What's included in the base rate?",
-          a: "Exclusive use of the space, energy, internet, climate, one studio assistant. Technical gear available on request — we agree on the details over email or WhatsApp.",
-        },
-        {
-          q: "What's your cancellation policy?",
-          a: "Free cancellation up to 7 days before. Between 7 and 2 days: 50%. Less than that: full rate.",
         },
       ],
     },
