@@ -159,7 +159,7 @@ export const dictionaries: Record<Locale, Dict> = {
         {
           num: "05",
           label: "Private Events",
-          body: "Cene, presentazioni, gathering.",
+          body: "Cene, presentazioni, ricevimenti.",
         },
       ],
     },
@@ -368,7 +368,7 @@ export const dictionaries: Record<Locale, Dict> = {
         {
           num: "05",
           label: "Private Events",
-          body: "Dinners, presentations, gatherings.",
+          body: "Dinners, presentations, receptions.",
         },
       ],
     },
