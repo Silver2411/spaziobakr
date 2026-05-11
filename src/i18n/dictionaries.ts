@@ -199,7 +199,7 @@ export const dictionaries: Record<Locale, Dict> = {
       sub: "Scrivici via email o chiama uno dei nostri contatti. Rispondiamo entro 24 ore con disponibilità e preventivo.",
       back: "Torna alla home",
       writeUs: "Scrivici",
-      callUs: "Chiamaci",
+      callUs: "Scrivici su WhatsApp",
       tagline: "Let's build future together.",
       form: {
         name: "Nome e cognome",
@@ -391,7 +391,7 @@ export const dictionaries: Record<Locale, Dict> = {
       sub: "Write us an email or call one of our contacts. We reply within 24 hours with availability and a quote.",
       back: "Back to home",
       writeUs: "Write us",
-      callUs: "Call us",
+      callUs: "Send us a WhatsApp",
       tagline: "Let's build future together.",
       form: {
         name: "Name & surname",

@@ -57,7 +57,7 @@ export default function BookingPage() {
             </div>
           </Reveal>
 
-          {/* Named phone contacts */}
+          {/* Named WhatsApp contacts */}
           <Reveal delay={0.1} className="md:col-span-9 md:col-start-2">
             <div className="border-t hairline pt-8 md:pt-10">
               <div className="eyebrow mb-5 text-ink/45">— {t.booking.callUs}</div>
@@ -66,7 +66,9 @@ export default function BookingPage() {
                   // line shape: "Camilla · +39 345 663 8150"
                   const [name, ...rest] = line.split("·");
                   const phone = rest.join("·").trim();
-                  const tel = phone.replace(/\s+/g, "");
+                  // wa.me requires the full international number, digits only,
+                  // no leading + (e.g. "+39 345 663 8150" -> "393456638150")
+                  const wa = phone.replace(/[^0-9]/g, "");
                   return (
                     <li
                       key={line}
@@ -76,7 +78,10 @@ export default function BookingPage() {
                         {name.trim()}
                       </span>
                       <a
-                        href={`tel:${tel}`}
+                        href={`https://wa.me/${wa}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="↗"
                         className="text-ink/75 tabular-nums transition-opacity hover:opacity-70"
                       >
                         {phone}
