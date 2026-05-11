@@ -52,7 +52,8 @@ export function Gallery() {
   const { t } = useT();
   const captions = t.gallery.captions;
 
-  // Two paired "spreads" — each pairs one photo with one caption.
+  // Three paired "spreads" — Space / Atmosphere / Elements.
+  // Each spread = centered caption block followed by a wide contained photo.
   const spreads = [
     {
       photo: photos.gallery[0],
@@ -65,6 +66,12 @@ export function Gallery() {
       caption: captions[1],
       num: "02",
       aspect: "aspect-[4/5] md:aspect-[3/2]",
+    },
+    {
+      photo: photos.gallery[3],
+      caption: captions[2],
+      num: "03",
+      aspect: "aspect-[4/5] md:aspect-[5/4]",
     },
   ];
 
