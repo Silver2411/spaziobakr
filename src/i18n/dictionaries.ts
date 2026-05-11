@@ -228,37 +228,27 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     info: {
       title: "Informazioni",
-      sub: "L'essenziale, prima di scriverci.",
+      sub: "Quello che c'è da sapere.",
       back: "Torna alla home",
       sections: [
         {
-          title: "Dove siamo",
+          title: "Lo spazio",
           body: [
-            "Somewhere in Milan. Indirizzo, accessi e dettagli logistici vengono condivisi alla conferma del booking.",
+            "528 m² di design industriale a Milano. Architettura in cemento grezzo, open space, soffitti alti.",
+            "Luce calda, interni artigianali, una selezione curata di pezzi d'arte e design.",
           ],
         },
         {
-          title: "Tariffe",
+          title: "Cosa puoi fare qui",
           body: [
-            "Ogni progetto riceve un preventivo dedicato, calibrato su durata, tipo di utilizzo e dimensioni della produzione.",
+            "Shooting · Content · Video & Film · Podcast · Eventi privati.",
           ],
         },
         {
-          title: "Cosa è incluso",
+          title: "Come prenotare",
           body: [
-            "Uso esclusivo dello spazio, energia, connessione, climatizzazione e supporto di studio. Tutto il resto si concorda.",
-          ],
-        },
-        {
-          title: "Attrezzatura",
-          body: [
-            "Su richiesta organizziamo set, fondali, illuminazione e crew. Le specifiche si definiscono insieme, sul brief.",
-          ],
-        },
-        {
-          title: "Spazio",
-          body: [
-            "Trattiamo lo spazio con cura e ci aspettiamo lo stesso. Le linee guida sono semplici e vengono condivise prima di ogni booking.",
+            "Scrivici a info@spaziobakrmilano.it o su WhatsApp ai contatti dedicati.",
+            "Disponibilità, tariffe e logistica vengono condivise di volta in volta sul brief.",
           ],
         },
       ],
@@ -403,37 +393,27 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     info: {
       title: "Information",
-      sub: "The essentials, before reaching out.",
+      sub: "What there is to know.",
       back: "Back to home",
       sections: [
         {
-          title: "Where we are",
+          title: "The space",
           body: [
-            "Somewhere in Milan. Address, access and logistics are shared upon booking confirmation.",
+            "528 m² of industrial design in Milan. Raw concrete architecture, open space structure, elevated ceilings.",
+            "Warm lighting, handcrafted interiors, a curated selection of art and design pieces.",
           ],
         },
         {
-          title: "Rates",
+          title: "What you can do here",
           body: [
-            "Every project gets a dedicated quote, calibrated on duration, type of use and production size.",
+            "Shooting · Content · Video & Film · Podcast · Private events.",
           ],
         },
         {
-          title: "What's included",
+          title: "How to book",
           body: [
-            "Exclusive use of the space, energy, connectivity, climate, and studio support. Everything else is agreed upon.",
-          ],
-        },
-        {
-          title: "Equipment",
-          body: [
-            "Sets, backdrops, lighting and crew on request. Specs are defined together, on the brief.",
-          ],
-        },
-        {
-          title: "Space",
-          body: [
-            "We treat the space with care and expect the same. The house guidelines are simple and shared before each booking.",
+            "Email info@spaziobakrmilano.it or WhatsApp one of the dedicated contacts.",
+            "Availability, rates and logistics are agreed case by case on the brief.",
           ],
         },
       ],
