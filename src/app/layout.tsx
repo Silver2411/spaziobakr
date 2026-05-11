@@ -43,7 +43,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="it" className={hanken.variable}>
+    <html lang="en" className={hanken.variable}>
       <body className="bg-bone text-ink antialiased">
         <LanguageProvider>
           <SmoothScroll />

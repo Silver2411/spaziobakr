@@ -41,12 +41,12 @@ export default function BookingPage() {
         </div>
       </section>
 
-      <section className="container-wide pb-[clamp(6rem,14vw,10rem)]">
+      <section className="container-wide pb-[clamp(4rem,10vw,7rem)]">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-16">
           {/* Email — primary contact, large editorial scale */}
           <Reveal className="md:col-span-9 md:col-start-2">
             <div className="border-t hairline pt-8 md:pt-10">
-              <div className="eyebrow mb-5 text-ink/45">— Write us</div>
+              <div className="eyebrow mb-5 text-ink/45">— {t.booking.writeUs}</div>
               <a
                 href={`mailto:${email}`}
                 className="display block break-all leading-[0.95] transition-opacity hover:opacity-70"
@@ -60,7 +60,7 @@ export default function BookingPage() {
           {/* Named phone contacts */}
           <Reveal delay={0.1} className="md:col-span-9 md:col-start-2">
             <div className="border-t hairline pt-8 md:pt-10">
-              <div className="eyebrow mb-5 text-ink/45">— Call us</div>
+              <div className="eyebrow mb-5 text-ink/45">— {t.booking.callUs}</div>
               <ul className="divide-y hairline">
                 {phones.map((line) => {
                   // line shape: "Camilla · +39 345 663 8150"
@@ -88,6 +88,20 @@ export default function BookingPage() {
             </div>
           </Reveal>
         </div>
+      </section>
+
+      {/* Closing tagline — brand statement */}
+      <section className="container-wide pb-[clamp(6rem,14vw,10rem)]">
+        <Reveal delay={0.15}>
+          <div className="border-t hairline pt-[clamp(3rem,8vw,5rem)]">
+            <p
+              className="display text-balance text-ink/85"
+              style={{ fontSize: "clamp(1.875rem, 5vw, 4rem)", lineHeight: 0.98 }}
+            >
+              {t.booking.tagline}
+            </p>
+          </div>
+        </Reveal>
       </section>
 
       <Footer />

@@ -41,20 +41,17 @@ export function UseCases() {
               <li
                 onMouseEnter={() => setHover(i)}
                 onMouseLeave={() => setHover(null)}
-                className="group relative grid grid-cols-12 items-baseline gap-4 py-6 md:py-8"
+                className="group relative grid grid-cols-12 items-baseline gap-4 py-7 md:py-10"
               >
                 <span className="eyebrow col-span-2 text-ink/40 md:col-span-1">
                   {item.num}
                 </span>
                 <h3
-                  className="display col-span-10 transition-transform duration-700 ease-out md:col-span-5 md:group-hover:-translate-x-2"
-                  style={{ fontSize: "clamp(1.5rem, 3.5vw, 3rem)" }}
+                  className="display col-span-10 transition-transform duration-700 ease-out md:col-span-10 md:group-hover:-translate-x-2"
+                  style={{ fontSize: "clamp(1.625rem, 4vw, 3.25rem)" }}
                 >
                   {item.label}
                 </h3>
-                <p className="col-span-12 text-sm text-ink/70 md:col-span-5 md:text-base">
-                  {item.body}
-                </p>
                 <span className="col-span-12 hidden justify-end text-right md:col-span-1 md:flex">
                   <AnimatePresence mode="wait">
                     {hover === i && (

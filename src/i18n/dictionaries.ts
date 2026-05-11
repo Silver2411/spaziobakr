@@ -1,7 +1,7 @@
 export type Locale = "it" | "en";
 
 export const locales: Locale[] = ["it", "en"];
-export const defaultLocale: Locale = "it";
+export const defaultLocale: Locale = "en";
 
 type Dict = {
   nav: {
@@ -61,6 +61,9 @@ type Dict = {
     title: string;
     sub: string;
     back: string;
+    writeUs: string;
+    callUs: string;
+    tagline: string;
     form: {
       name: string;
       email: string;
@@ -98,7 +101,7 @@ export const dictionaries: Record<Locale, Dict> = {
       spaces: "Spazio",
       services: "Usi",
       info: "Info",
-      book: "Prenota",
+      book: "Contatti",
     },
     hero: {
       eyebrow: "Spazio BAKR · Studio · Loft",
@@ -115,52 +118,32 @@ export const dictionaries: Record<Locale, Dict> = {
       line3: "convinzione, audacia.",
     },
     gallery: {
-      eyebrow: "S.02 — Space",
+      eyebrow: "S.02 — Spazio",
       title: "Essenziale, bilanciato, pensato.",
       captions: [
         {
-          title: "Space",
-          body: "528 m² di industrial design. Architettura in cemento grezzo. Open space e soffitti alti.",
+          title: "Spazio",
+          body: "528 m² di design industriale. Architettura in cemento grezzo. Open space e soffitti alti.",
         },
         {
-          title: "Atmosphere",
+          title: "Atmosfera",
           body: "Un senso di calore dentro una struttura contemporanea, dove ogni elemento è pensato per evocare equilibrio, eleganza e armonia.",
         },
         {
-          title: "Elements",
+          title: "Elementi",
           body: "Luce calda, interni artigianali, una selezione curata di pezzi d'arte e design.",
         },
       ],
     },
     useCases: {
-      eyebrow: "S.03 — Multifunctional space",
+      eyebrow: "S.03 — Spazio multifunzionale",
       title: "Uno spazio multifunzionale.",
       items: [
-        {
-          num: "01",
-          label: "Shooting",
-          body: "Editoriale, moda, ritratto.",
-        },
-        {
-          num: "02",
-          label: "Content",
-          body: "Brand, lookbook, still life.",
-        },
-        {
-          num: "03",
-          label: "Video & Film",
-          body: "Set ampi, isolamento acustico.",
-        },
-        {
-          num: "04",
-          label: "Podcast",
-          body: "Intervista, conversazione, registrazione.",
-        },
-        {
-          num: "05",
-          label: "Private Events",
-          body: "Cene, presentazioni, ricevimenti.",
-        },
+        { num: "01", label: "Shooting", body: "" },
+        { num: "02", label: "Contenuti", body: "" },
+        { num: "03", label: "Video & Film", body: "" },
+        { num: "04", label: "Podcast", body: "" },
+        { num: "05", label: "Eventi Privati", body: "" },
       ],
     },
     specs: {
@@ -212,9 +195,12 @@ export const dictionaries: Record<Locale, Dict> = {
       legal: "© 2026 Spazio BAKR. Tutti i diritti riservati.",
     },
     booking: {
-      title: "Prenota lo spazio",
+      title: "Contatti",
       sub: "Scrivici via email o chiama uno dei nostri contatti. Rispondiamo entro 24 ore con disponibilità e preventivo.",
       back: "Torna alla home",
+      writeUs: "Scrivici",
+      callUs: "Chiamaci",
+      tagline: "Let's build future together.",
       form: {
         name: "Nome e cognome",
         email: "Email",
@@ -307,7 +293,7 @@ export const dictionaries: Record<Locale, Dict> = {
       spaces: "Space",
       services: "Uses",
       info: "Info",
-      book: "Book",
+      book: "Contacts",
     },
     hero: {
       eyebrow: "Spazio BAKR · Studio · Loft",
@@ -345,31 +331,11 @@ export const dictionaries: Record<Locale, Dict> = {
       eyebrow: "S.03 — Multifunctional space",
       title: "A multifunctional space.",
       items: [
-        {
-          num: "01",
-          label: "Shooting",
-          body: "Editorial, fashion, portrait.",
-        },
-        {
-          num: "02",
-          label: "Content",
-          body: "Brand, lookbook, still life.",
-        },
-        {
-          num: "03",
-          label: "Video & Film",
-          body: "Wide sets, acoustic isolation.",
-        },
-        {
-          num: "04",
-          label: "Podcast",
-          body: "Interview, conversation, recording.",
-        },
-        {
-          num: "05",
-          label: "Private Events",
-          body: "Dinners, presentations, receptions.",
-        },
+        { num: "01", label: "Shooting", body: "" },
+        { num: "02", label: "Content", body: "" },
+        { num: "03", label: "Video & Film", body: "" },
+        { num: "04", label: "Podcast", body: "" },
+        { num: "05", label: "Private Events", body: "" },
       ],
     },
     specs: {
@@ -421,9 +387,12 @@ export const dictionaries: Record<Locale, Dict> = {
       legal: "© 2026 Spazio BAKR. All rights reserved.",
     },
     booking: {
-      title: "Book the space",
+      title: "Contacts",
       sub: "Write us an email or call one of our contacts. We reply within 24 hours with availability and a quote.",
       back: "Back to home",
+      writeUs: "Write us",
+      callUs: "Call us",
+      tagline: "Let's build future together.",
       form: {
         name: "Name & surname",
         email: "Email",
