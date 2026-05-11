@@ -162,11 +162,15 @@ export const dictionaries: Record<Locale, Dict> = {
       items: [
         {
           q: "Come si prenota lo spazio?",
-          a: "Compila il form di prenotazione: ti rispondiamo entro 24 ore con disponibilità e preventivo.",
+          a: "Scrivici a info@spaziobakrmilano.it o mandaci un WhatsApp a uno dei contatti dedicati. Rispondiamo entro 24 ore con disponibilità e preventivo.",
+        },
+        {
+          q: "Quali sono i tempi di risposta?",
+          a: "Email e WhatsApp vengono gestiti entro 24 ore nei giorni lavorativi. Per richieste urgenti consigliamo il contatto diretto via WhatsApp.",
         },
         {
           q: "Cosa è incluso nella tariffa base?",
-          a: "Uso esclusivo dello spazio, energia, internet, climatizzazione, una persona di studio in supporto. Attrezzatura tecnica su richiesta.",
+          a: "Uso esclusivo dello spazio, energia, internet, climatizzazione, una persona di studio in supporto. Attrezzatura tecnica su richiesta — la concordiamo via email o WhatsApp.",
         },
         {
           q: "Avete una policy di cancellazione?",
@@ -354,11 +358,15 @@ export const dictionaries: Record<Locale, Dict> = {
       items: [
         {
           q: "How do I book the space?",
-          a: "Fill the booking form — we reply within 24 hours with availability and a quote.",
+          a: "Email info@spaziobakrmilano.it or send a WhatsApp to one of the dedicated contacts. We reply within 24 hours with availability and a quote.",
+        },
+        {
+          q: "How fast do you reply?",
+          a: "Email and WhatsApp are handled within 24 hours on business days. For urgent requests we recommend reaching out on WhatsApp.",
         },
         {
           q: "What's included in the base rate?",
-          a: "Exclusive use of the space, energy, internet, climate, one studio assistant. Technical gear available on request.",
+          a: "Exclusive use of the space, energy, internet, climate, one studio assistant. Technical gear available on request — we agree on the details over email or WhatsApp.",
         },
         {
           q: "What's your cancellation policy?",
