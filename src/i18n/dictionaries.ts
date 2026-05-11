@@ -185,7 +185,7 @@ export const dictionaries: Record<Locale, Dict> = {
         "Riccardo · +39 329 879 1269",
       ],
       socials: [
-        { label: "Instagram", href: "https://www.instagram.com/spazio.bakr/" },
+        { label: "Instagram", href: "https://www.instagram.com/spazio.bakr?igsh=MWNpeHdkNzM2dm9xNg==" },
       ],
       legal: "© 2026 Spazio BAKR. Tutti i diritti riservati.",
     },
@@ -372,7 +372,7 @@ export const dictionaries: Record<Locale, Dict> = {
         "Riccardo · +39 329 879 1269",
       ],
       socials: [
-        { label: "Instagram", href: "https://www.instagram.com/spazio.bakr/" },
+        { label: "Instagram", href: "https://www.instagram.com/spazio.bakr?igsh=MWNpeHdkNzM2dm9xNg==" },
       ],
       legal: "© 2026 Spazio BAKR. All rights reserved.",
     },
