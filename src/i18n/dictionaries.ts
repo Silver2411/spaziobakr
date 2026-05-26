@@ -162,7 +162,7 @@ export const dictionaries: Record<Locale, Dict> = {
       items: [
         {
           q: "Come si prenota lo spazio?",
-          a: "Scrivici a info@spaziobakrmilano.it o mandaci un WhatsApp a uno dei contatti dedicati. Rispondiamo entro 24 ore con disponibilità e preventivo.",
+          a: "Scrivici a info@spaziobakrmilano.com o mandaci un WhatsApp a uno dei contatti dedicati. Rispondiamo entro 24 ore con disponibilità e preventivo.",
         },
         {
           q: "Quali sono i tempi di risposta?",
@@ -179,7 +179,7 @@ export const dictionaries: Record<Locale, Dict> = {
     footer: {
       address: ["Spazio BAKR", "Somewhere in Milan"],
       contact: [
-        "info@spaziobakrmilano.it",
+        "info@spaziobakrmilano.com",
         "Camilla · +39 345 663 8150",
         "Flavio · +39 331 833 9903",
         "Riccardo · +39 329 879 1269",
@@ -222,7 +222,7 @@ export const dictionaries: Record<Locale, Dict> = {
         successTitle: "Richiesta inviata.",
         successBody: "Ti rispondiamo entro 24 ore con disponibilità e preventivo.",
         errorTitle: "Qualcosa è andato storto.",
-        errorBody: "Riprova tra qualche istante o scrivi a info@spaziobakrmilano.it.",
+        errorBody: "Riprova tra qualche istante o scrivi a info@spaziobakrmilano.com.",
         requiredHint: "I campi con * sono obbligatori.",
       },
     },
@@ -247,7 +247,7 @@ export const dictionaries: Record<Locale, Dict> = {
         {
           title: "Come prenotare",
           body: [
-            "Scrivici a info@spaziobakrmilano.it o su WhatsApp ai contatti dedicati.",
+            "Scrivici a info@spaziobakrmilano.com o su WhatsApp ai contatti dedicati.",
             "Disponibilità, tariffe e logistica vengono condivise di volta in volta sul brief.",
           ],
         },
@@ -327,7 +327,7 @@ export const dictionaries: Record<Locale, Dict> = {
       items: [
         {
           q: "How do I book the space?",
-          a: "Email info@spaziobakrmilano.it or send a WhatsApp to one of the dedicated contacts. We reply within 24 hours with availability and a quote.",
+          a: "Email info@spaziobakrmilano.com or send a WhatsApp to one of the dedicated contacts. We reply within 24 hours with availability and a quote.",
         },
         {
           q: "How fast do you reply?",
@@ -344,7 +344,7 @@ export const dictionaries: Record<Locale, Dict> = {
     footer: {
       address: ["Spazio BAKR", "Somewhere in Milan"],
       contact: [
-        "info@spaziobakrmilano.it",
+        "info@spaziobakrmilano.com",
         "Camilla · +39 345 663 8150",
         "Flavio · +39 331 833 9903",
         "Riccardo · +39 329 879 1269",
@@ -387,7 +387,7 @@ export const dictionaries: Record<Locale, Dict> = {
         successTitle: "Request sent.",
         successBody: "We'll reply within 24 hours with availability and a quote.",
         errorTitle: "Something went wrong.",
-        errorBody: "Please try again or write to info@spaziobakrmilano.it.",
+        errorBody: "Please try again or write to info@spaziobakrmilano.com.",
         requiredHint: "Fields marked with * are required.",
       },
     },
@@ -412,7 +412,7 @@ export const dictionaries: Record<Locale, Dict> = {
         {
           title: "How to book",
           body: [
-            "Email info@spaziobakrmilano.it or WhatsApp one of the dedicated contacts.",
+            "Email info@spaziobakrmilano.com or WhatsApp one of the dedicated contacts.",
             "Availability, rates and logistics are agreed case by case on the brief.",
           ],
         },
